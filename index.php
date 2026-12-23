@@ -9,6 +9,7 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c2a21">
+<script src="assets/theme.js"></script>
 <title>Penerimaan Siswa Berprestasi | SMA Prestasi</title>
 <meta name="description" content="Penerimaan siswa berprestasi SMA Prestasi tahun ajaran 2026/2027. Daftar online untuk bidang akademik, olahraga, seni, teknologi, dan keagamaan.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -42,6 +43,10 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
     </nav>
 
     <div class="nav-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Aktifkan mode gelap" title="Aktifkan mode gelap" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
       <a class="nav-admin" href="admin/login.php" aria-label="Login admin">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
         <span>Admin</span>
@@ -76,6 +81,11 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
     <a href="#daftar"><span>03</span>Formulir Pendaftaran</a>
   </nav>
   <div class="drawer-foot">
+    <button class="theme-toggle drawer-theme" type="button" data-theme-toggle aria-label="Aktifkan mode gelap" title="Aktifkan mode gelap" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      <span class="theme-toggle-text" data-theme-toggle-label>Mode gelap</span>
+    </button>
     <p>Punya pertanyaan seputar pendaftaran? Hubungi pihak sekolah saat jam layanan.</p>
     <a class="btn btn-primary btn-lg btn-block" href="#daftar">Daftar Sekarang <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     <a class="drawer-admin" href="admin/login.php">
