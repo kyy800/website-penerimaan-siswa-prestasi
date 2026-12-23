@@ -9,15 +9,15 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c2a21">
-<script src="assets/theme.js"></script>
+<script src="assets/theme.js?v=<?= filemtime(__DIR__ . '/assets/theme.js') ?>"></script>
 <title>Penerimaan Siswa Berprestasi | SMA Prestasi</title>
 <meta name="description" content="Penerimaan siswa berprestasi SMA Prestasi tahun ajaran 2026/2027. Daftar online untuk bidang akademik, olahraga, seni, teknologi, dan keagamaan.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<script src="assets/app.js" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=<?= filemtime(__DIR__ . '/assets/style.css') ?>">
+<script src="assets/app.js?v=<?= filemtime(__DIR__ . '/assets/app.js') ?>" defer></script>
 </head>
 <body class="site-body">
 <a class="skip-link" href="#konten">Lewati ke konten utama</a>
