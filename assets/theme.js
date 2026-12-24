@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'sma-theme';
+  const STORAGE_KEY = 'prestasiqu-theme';
   const DARK_THEME_COLOR = '#0a241c';
   const root = document.documentElement;
   const systemDark = window.matchMedia('(prefers-color-scheme: dark)');

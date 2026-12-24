@@ -10,8 +10,8 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c2a21">
 <script src="assets/theme.js?v=<?= filemtime(__DIR__ . '/assets/theme.js') ?>"></script>
-<title>Penerimaan Siswa Berprestasi | SMA Prestasi</title>
-<meta name="description" content="Penerimaan siswa berprestasi SMA Prestasi tahun ajaran 2026/2027. Daftar online untuk bidang akademik, olahraga, seni, teknologi, dan keagamaan.">
+<title>Penerimaan Siswa Berprestasi | PrestasiQu</title>
+<meta name="description" content="Penerimaan siswa berprestasi PrestasiQu tahun ajaran 2026/2027. Daftar online untuk bidang akademik, olahraga, seni, teknologi, dan keagamaan.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,12 +26,12 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
 
 <header class="site-header" data-header>
   <div class="container nav-shell">
-    <a class="brand" href="#beranda" aria-label="SMA Prestasi - Beranda">
+    <a class="brand" href="#beranda" aria-label="PrestasiQu - Beranda">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 32 32" fill="none"><path d="M16 2.5c1.2 7.7 5.8 12.3 13.5 13.5C21.8 17.2 17.2 21.8 16 29.5 14.8 21.8 10.2 17.2 2.5 16 10.2 14.8 14.8 10.2 16 2.5Z" fill="currentColor"/></svg>
       </span>
       <span class="brand-text">
-        <span class="brand-name">SMA <b>PRESTASI</b></span>
+        <span class="brand-name">Prestasi<b>Qu</b></span>
         <small>Penerimaan Siswa Baru</small>
       </span>
     </a>
@@ -69,7 +69,7 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 32 32" fill="none"><path d="M16 2.5c1.2 7.7 5.8 12.3 13.5 13.5C21.8 17.2 17.2 21.8 16 29.5 14.8 21.8 10.2 17.2 2.5 16 10.2 14.8 14.8 10.2 16 2.5Z" fill="currentColor"/></svg>
       </span>
-      <span class="brand-text"><span class="brand-name">SMA <b>PRESTASI</b></span><small>Penerimaan Siswa Baru</small></span>
+      <span class="brand-text"><span class="brand-name">Prestasi<b>Qu</b></span><small>Penerimaan Siswa Baru</small></span>
     </a>
     <button class="icon-btn" type="button" aria-label="Tutup menu" data-nav-close>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
@@ -238,7 +238,7 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
           <span class="eyebrow">Mengapa Bergabung?</span>
           <h2>Tempat terbaik untuk <em>potensi luar biasa.</em></h2>
         </div>
-        <p class="section-lead" data-reveal style="--delay:120ms">Kami percaya setiap siswa memiliki keunggulan unik. Di SMA Prestasi, bakat dan kerja keras mendapat ruang untuk tumbuh menjadi sesuatu yang berarti.</p>
+        <p class="section-lead" data-reveal style="--delay:120ms">Kami percaya setiap siswa memiliki keunggulan unik. Di PrestasiQu, bakat dan kerja keras mendapat ruang untuk tumbuh menjadi sesuatu yang berarti.</p>
       </div>
 
       <div class="bento">
@@ -323,7 +323,7 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
           <span class="eyebrow">Langkah Pendaftaran</span>
           <h2 style="color:#fff">Mudah, jelas, dan <em>terarah.</em></h2>
         </div>
-        <p class="section-lead section-lead--center" data-reveal style="--delay:120ms">Tiga langkah sederhana untuk memulai perjalananmu bersama SMA Prestasi.</p>
+        <p class="section-lead section-lead--center" data-reveal style="--delay:120ms">Tiga langkah sederhana untuk memulai perjalananmu bersama PrestasiQu.</p>
       </div>
 
       <div class="timeline" data-reveal="timeline">
@@ -598,7 +598,7 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
         <div class="cta-copy">
           <span class="eyebrow">Siap Bergabung?</span>
           <h2>Prestasimu layak mendapat <em>tempat terbaik.</em></h2>
-          <p>Lengkapi formulir pendaftaran dan tunjukkan potensi terbaikmu bersama SMA Prestasi.</p>
+          <p>Lengkapi formulir pendaftaran dan tunjukkan potensi terbaikmu bersama PrestasiQu.</p>
         </div>
         <a class="btn btn-lime btn-lg" href="#daftar">
           Isi Formulir
@@ -618,7 +618,7 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none"><path d="M16 2.5c1.2 7.7 5.8 12.3 13.5 13.5C21.8 17.2 17.2 21.8 16 29.5 14.8 21.8 10.2 17.2 2.5 16 10.2 14.8 14.8 10.2 16 2.5Z" fill="currentColor"/></svg>
           </span>
-          <span class="brand-text"><span class="brand-name">SMA <b>PRESTASI</b></span><small>Penerimaan Siswa Baru</small></span>
+          <span class="brand-text"><span class="brand-name">Prestasi<b>Qu</b></span><small>Penerimaan Siswa Baru</small></span>
         </a>
         <p>Ruang bagi siswa berprestasi untuk tumbuh, berkarya, dan meraih masa depan yang lebih cerah.</p>
       </div>
@@ -635,7 +635,7 @@ $error = is_string($_GET['error'] ?? null) ? $_GET['error'] : '';
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 SMA Prestasi &middot; Sistem Penerimaan Siswa Berprestasi</p>
+      <p>&copy; 2026 PrestasiQu &middot; Sistem Penerimaan Siswa Berprestasi</p>
       <p>Dibuat untuk proses penerimaan siswa yang lebih mudah dan transparan.</p>
     </div>
   </div>

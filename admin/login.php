@@ -21,7 +21,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c2a21">
 <script src="../assets/theme.js?v=<?= filemtime(__DIR__ . '/../assets/theme.js') ?>"></script>
-<title>Login Admin | SMA Prestasi</title>
+<title>Login Admin | PrestasiQu</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,11 +34,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body class="login-page">
 <div class="login-shell">
   <section class="login-showcase" aria-label="Tentang portal admin">
-    <a class="brand brand-light showcase-brand" href="../index.php" aria-label="SMA Prestasi - Halaman utama">
+    <a class="brand brand-light showcase-brand" href="../index.php" aria-label="PrestasiQu - Halaman utama">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 32 32" fill="none"><path d="M16 2.5c1.2 7.7 5.8 12.3 13.5 13.5C21.8 17.2 17.2 21.8 16 29.5 14.8 21.8 10.2 17.2 2.5 16 10.2 14.8 14.8 10.2 16 2.5Z" fill="currentColor"/></svg>
       </span>
-      <span class="brand-text"><span class="brand-name">SMA <b>PRESTASI</b></span><small>Portal Administrator</small></span>
+      <span class="brand-text"><span class="brand-name">Prestasi<b>Qu</b></span><small>Portal Administrator</small></span>
     </a>
 
     <div class="showcase-inner">
@@ -62,7 +62,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
 
     <span class="showcase-art" aria-hidden="true"></span>
-    <p class="showcase-foot">SMA Prestasi &middot; Sistem Penerimaan Siswa Berprestasi</p>
+    <p class="showcase-foot">PrestasiQu &middot; Sistem Penerimaan Siswa Berprestasi</p>
   </section>
 
   <main class="login-panel">

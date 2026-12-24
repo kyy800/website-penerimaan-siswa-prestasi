@@ -81,7 +81,7 @@ $adaDeskripsi = trim((string)($r['deskripsi_prestasi'] ?? '')) !== '';
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a241c">
 <script src="../assets/theme.js?v=<?= filemtime(__DIR__ . '/../assets/theme.js') ?>"></script>
-<title>Detail <?= e($r['nama_lengkap']) ?> | Admin SMA Prestasi</title>
+<title>Detail <?= e($r['nama_lengkap']) ?> | Admin PrestasiQu</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,11 +97,11 @@ $adaDeskripsi = trim((string)($r['deskripsi_prestasi'] ?? '')) !== '';
 <div class="admin-shell">
   <aside class="admin-sidebar" id="adminSidebar" aria-label="Navigasi admin">
     <div class="sidebar-head">
-      <a class="brand brand-light" href="../index.php" aria-label="SMA Prestasi">
+      <a class="brand brand-light" href="../index.php" aria-label="PrestasiQu">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none"><path d="M16 2.5c1.2 7.7 5.8 12.3 13.5 13.5C21.8 17.2 17.2 21.8 16 29.5 14.8 21.8 10.2 17.2 2.5 16 10.2 14.8 14.8 10.2 16 2.5Z" fill="currentColor"/></svg>
         </span>
-        <span class="brand-text"><span class="brand-name">SMA <b>PRESTASI</b></span><small>Admin Panel</small></span>
+        <span class="brand-text"><span class="brand-name">Prestasi<b>Qu</b></span><small>Admin Panel</small></span>
       </a>
       <button class="icon-btn sidebar-close" type="button" aria-label="Tutup menu admin" data-admin-close>
         <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
